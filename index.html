@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Boamah ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    color:white;
+    text-align:center;
+}
+
+.container{
+    max-width:400px;
+    padding:30px;
+}
+
+h1{
+    font-size:2.8rem;
+    margin-bottom:20px;
+}
+
+p{
+    font-weight:300;
+    margin-bottom:30px;
+}
+
+button{
+    padding:12px 30px;
+    margin:10px;
+    border:none;
+    border-radius:30px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+.yes{
+    background:#ffffff;
+    color:#2a5298;
+}
+
+.yes:hover{
+    transform:scale(1.1);
+}
+
+.no{
+    background:#0f2027;
+    color:white;
+}
+
+.no:hover{
+    transform:scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Boamah ❤️</h1>
+    <p>You mean more to me than words can explain.</p>
+    <p>Would you make me the happiest and be my Valentine?</p>
+
+    <button id="yesBtn" class="yes" onclick="showYes()">Yes 💖</button>
+    <button id="noBtn" class="no" onclick="removeNo()">No 😅</button>
+</div>
+
+<script>
+function showYes(){
+    document.body.innerHTML = `
+    <div style="
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        background:linear-gradient(135deg,#ff9966,#ff5e62);
+        color:white;
+        text-align:center;
+        padding:20px;">
+        <div>
+            <h1>Thank you, Boamah ❤️</h1>
+            <p>You just made me the happiest person alive.</p>
+        </div>
+    </div>
+    `;
+}
+
+function removeNo(){
+    const noButton = document.getElementById("noBtn");
+    noButton.remove();
+}
+</script>
+
+</body>
+</html>
